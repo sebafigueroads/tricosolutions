@@ -11,148 +11,147 @@
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --noche:#0B0906;--noche2:#131009;--noche3:#1D1810;
-  --oro:#C9A227;--oro2:#E8C766;--oro3:#F4E4B0;
-  --tx:#A99E8B;--tx2:#D6CDBB;--wh:#FBF8F1;
+  --paper:#FDFBF7;--paper2:#F6F1E8;--paper3:#EDE5D6;--paper4:#E3D8C4;
+  --oro:#A8841E;--oro2:#C9A227;--oro3:#E8C766;
+  --tinta:#191510;--tinta2:#403930;--mut:#7C7365;
+  --line:rgba(25,21,16,.12);
   --f:'Inter',sans-serif;--fd:'Cormorant Garamond',serif;--fm:'JetBrains Mono',monospace;
 }
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:var(--f);background:var(--noche);color:var(--tx);line-height:1.72;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-h1,h2,h3{font-family:var(--fd);color:var(--wh);line-height:1.04;font-weight:500;letter-spacing:-.005em}
+body{font-family:var(--f);background:var(--paper);color:var(--tinta2);line-height:1.74;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--fd);color:var(--tinta);line-height:1.04;font-weight:500;letter-spacing:-.005em}
 img{max-width:100%;display:block}
 a{text-decoration:none;color:inherit}
-::selection{background:rgba(201,162,39,.3);color:var(--wh)}
+::selection{background:rgba(201,162,39,.24)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
-.mono{font-family:var(--fm)}
-.kick{font-family:var(--fm);font-size:.62rem;letter-spacing:3.4px;text-transform:uppercase;color:var(--oro);display:inline-block}
+.kick{font-family:var(--fm);font-size:.62rem;letter-spacing:3.2px;text-transform:uppercase;color:var(--oro);display:inline-block}
 
 /* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(20px,5vw,56px);transition:.35s}
-nav.sc{background:rgba(11,9,6,.93);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,162,39,.16)}
+nav{position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(20px,5vw,56px);background:rgba(253,251,247,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .lg img{height:46px;width:auto}
-nav .mid{display:flex;gap:26px;font-size:.82rem;color:var(--tx2)}
-nav .mid a:hover{color:var(--oro2)}
-nav .cta{font-family:var(--fm);font-size:.68rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--noche);background:var(--oro);padding:12px 22px;border-radius:2px;transition:.3s}
-nav .cta:hover{background:var(--oro3)}
+nav .mid{display:flex;gap:26px;font-size:.84rem;color:var(--mut);font-weight:400}
+nav .mid a:hover{color:var(--oro)}
+nav .cta{font-family:var(--fm);font-size:.67rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--paper);background:var(--tinta);padding:12px 22px;border-radius:100px;transition:.3s}
+nav .cta:hover{background:var(--oro);color:var(--tinta)}
 @media(max-width:960px){nav .mid{display:none}}
 
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;padding:120px clamp(20px,5vw,56px) clamp(46px,7vh,76px);overflow:hidden}
-.hero::before{content:'';position:absolute;inset:0;background:url('img/gal/hombre-hero.jpg') center 22%/cover;z-index:-2;animation:hz 22s ease-out forwards}
-@keyframes hz{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,9,6,.72) 0%,rgba(11,9,6,.34) 34%,rgba(11,9,6,.96) 88%)}
-.hero-in{max-width:1160px;margin:0 auto;width:100%}
-.hero h1{font-size:clamp(2.5rem,7.2vw,6rem);max-width:17ch;margin:22px 0 0}
-.hero h1 em{font-style:italic;color:var(--oro2)}
-.hero .sub{max-width:480px;margin-top:24px;font-size:1.04rem;color:var(--tx2)}
-.hero .row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.bt{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:.7rem;letter-spacing:2px;text-transform:uppercase;padding:16px 30px;border-radius:2px;transition:.3s}
-.bt-p{background:var(--oro);color:var(--noche)}
-.bt-p:hover{background:var(--oro3);letter-spacing:2.6px}
-.bt-o{border:1px solid rgba(232,199,102,.42);color:var(--oro2)}
-.bt-o:hover{border-color:var(--oro2);background:rgba(201,162,39,.1)}
-.hero .place{position:absolute;right:clamp(20px,5vw,56px);bottom:clamp(46px,7vh,76px);text-align:right;font-family:var(--fm);font-size:.6rem;letter-spacing:2px;color:var(--tx);line-height:2.1}
-.hero .place b{color:var(--oro2);font-weight:400}
-@media(max-width:900px){.hero .place{display:none}}
+/* hero claro: arco fotográfico + tipografía serif */
+.hero{max-width:1160px;margin:0 auto;padding:clamp(104px,14vh,150px) clamp(20px,5vw,56px) clamp(30px,5vw,56px);display:flex;flex-wrap:wrap;gap:clamp(28px,4.5vw,64px);align-items:center}
+.hero .tx{flex:1.08;min-width:min(420px,100%)}
+.hero h1{font-size:clamp(2.5rem,6.4vw,5rem);max-width:15ch;margin:20px 0 0}
+.hero h1 em{font-style:italic;color:var(--oro)}
+.hero .sub{max-width:460px;margin-top:22px;font-size:1.04rem}
+.hero .row{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+.bt{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:.69rem;letter-spacing:2px;text-transform:uppercase;padding:16px 30px;border-radius:100px;transition:.3s}
+.bt-p{background:var(--tinta);color:var(--paper)}
+.bt-p:hover{background:var(--oro);color:var(--tinta);letter-spacing:2.5px}
+.bt-o{border:1px solid var(--line);color:var(--tinta)}
+.bt-o:hover{border-color:var(--oro);color:var(--oro)}
+.hero .meta{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 30px;font-family:var(--fm);font-size:.6rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--mut)}
+.hero .meta b{color:var(--oro);font-weight:400}
+/* el video vertical entra como pieza de arco */
+.hero .vis{flex:.92;min-width:min(300px,100%);position:relative}
+.hero .arco{border-radius:280px 280px 20px 20px;overflow:hidden;box-shadow:0 30px 70px rgba(25,21,16,.2);position:relative;background:var(--paper3)}
+.hero .arco video{width:100%;height:clamp(360px,58vh,580px);object-fit:cover;display:block}
+.hero .sello{position:absolute;left:14px;bottom:22px;width:112px;height:112px;background:var(--paper);border-radius:50%;box-shadow:0 14px 34px rgba(25,21,16,.16);display:grid;place-items:center;padding:12px}
+.hero .sello img{width:100%;height:100%;object-fit:contain}
+@media(max-width:520px){.hero .sello{width:84px;height:84px;left:12px;bottom:14px}}
 
 /* cinta */
-.cinta{border-top:1px solid rgba(201,162,39,.18);border-bottom:1px solid rgba(201,162,39,.18);overflow:hidden;padding:16px 0;background:var(--noche2)}
-.cinta .track{display:flex;gap:56px;width:max-content;animation:mq 30s linear infinite;font-family:var(--fm);font-size:.64rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--tx2);white-space:nowrap}
-.cinta .track b{color:var(--oro2);font-weight:400}
+.cinta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:15px 0;background:var(--paper2)}
+.cinta .track{display:flex;gap:54px;width:max-content;animation:mq 30s linear infinite;font-family:var(--fm);font-size:.63rem;letter-spacing:2.3px;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.cinta .track b{color:var(--oro);font-weight:400}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* manifiesto */
-.mani{padding:clamp(70px,12vw,140px) 0}
-.mani-in{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:clamp(30px,5vw,70px)}
-.mani .l{flex:.8;min-width:min(250px,100%)}
-.mani .r{flex:1.2;min-width:min(400px,100%)}
-.mani blockquote{font-family:var(--fd);font-size:clamp(1.5rem,3.4vw,2.6rem);line-height:1.24;color:var(--wh);font-weight:300;margin-bottom:26px}
-.mani blockquote em{font-style:italic;color:var(--oro2)}
+.mani{padding:clamp(66px,11vw,130px) 0}
+.mani-in{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:clamp(28px,5vw,68px)}
+.mani .l{flex:.75;min-width:min(230px,100%)}
+.mani .r{flex:1.25;min-width:min(400px,100%)}
+.mani blockquote{font-family:var(--fd);font-size:clamp(1.5rem,3.4vw,2.6rem);line-height:1.24;color:var(--tinta);font-weight:300;margin-bottom:24px}
+.mani blockquote em{font-style:italic;color:var(--oro)}
 .mani p{max-width:56ch;margin-bottom:16px}
 
-/* capítulos de tratamiento */
-.caps{padding:0 0 clamp(30px,5vw,60px)}
-.cap{position:relative;min-height:88svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;margin-bottom:clamp(40px,6vw,80px)}
-.cap:nth-of-type(odd){border-radius:0 clamp(60px,12vw,200px) 0 0}
-.cap:nth-of-type(even){border-radius:clamp(60px,12vw,200px) 0 0 0}
-.cap .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transform:scale(1.05);transition:transform 1.3s ease;filter:saturate(.9)}
-.cap:hover .bg{transform:scale(1)}
-.cap::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,9,6,.3),rgba(11,9,6,.95) 82%)}
-.cap-in{width:100%;max-width:1160px;margin:0 auto;padding:clamp(30px,5vw,64px) clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;align-items:flex-end;gap:26px clamp(30px,5vw,64px)}
-.cap .num{font-family:var(--fd);font-size:clamp(3rem,8vw,6rem);color:transparent;-webkit-text-stroke:1px rgba(232,199,102,.55);line-height:.85}
-.cap .tx{flex:1;min-width:min(300px,100%)}
-.cap h2{font-size:clamp(1.9rem,4.6vw,3.4rem);margin:12px 0 14px}
-.cap p{max-width:50ch;color:var(--tx2)}
-.cap ul{list-style:none;min-width:min(280px,100%);flex:.9;border-top:1px solid rgba(232,199,102,.34)}
-.cap ul li{padding:12px 2px;border-bottom:1px solid rgba(251,248,241,.12);font-size:.9rem;color:var(--wh);display:flex;gap:12px;font-weight:400;transition:.25s}
-.cap ul li::before{content:'✦';color:var(--oro2)}
+/* capítulos: foto + panel claro (nada de texto sobre foto oscura) */
+.caps{padding:0 0 clamp(20px,4vw,50px)}
+.cap{max-width:1160px;margin:0 auto clamp(34px,5vw,70px);padding:0 clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:clamp(20px,3.4vw,48px);align-items:stretch}
+.cap:nth-of-type(even) .ph{order:2}
+.cap .ph{flex:1.05;min-width:min(300px,100%);overflow:hidden;box-shadow:0 24px 56px rgba(25,21,16,.16);background:var(--paper3)}
+.cap:nth-of-type(odd) .ph{border-radius:20px 20px 20px 130px}
+.cap:nth-of-type(even) .ph{border-radius:20px 20px 130px 20px}
+.cap .ph img{width:100%;height:100%;min-height:clamp(280px,42vh,430px);object-fit:cover;transition:transform 1.1s ease}
+.cap .ph:hover img{transform:scale(1.04)}
+.cap .tx{flex:1;min-width:min(310px,100%);display:flex;flex-direction:column;justify-content:center;padding:clamp(6px,2vw,22px) 0}
+.cap .num{font-family:var(--fd);font-size:clamp(2.2rem,4.6vw,3.4rem);color:var(--paper4);line-height:.9;margin-bottom:6px}
+.cap h2{font-size:clamp(1.7rem,3.8vw,2.7rem);margin:8px 0 12px}
+.cap .tx>p{max-width:48ch;margin-bottom:16px}
+.cap ul{list-style:none;border-top:1px solid var(--line)}
+.cap ul li{padding:11px 2px;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--tinta);display:flex;gap:12px;font-weight:400;transition:.25s}
+.cap ul li::before{content:'✦';color:var(--oro)}
 .cap ul li:hover{padding-left:10px}
 
 /* proceso */
-.proc{max-width:1160px;margin:0 auto;padding:clamp(60px,10vw,120px) clamp(20px,5vw,56px)}
+.proc{max-width:1160px;margin:0 auto;padding:clamp(56px,9vw,110px) clamp(20px,5vw,56px)}
 .proc h2{font-size:clamp(1.9rem,4.4vw,3.2rem);max-width:20ch;margin:18px 0 16px}
-.proc>p{max-width:56ch;margin-bottom:44px}
+.proc>p{max-width:56ch;margin-bottom:40px}
 .pl{position:relative;display:flex;flex-direction:column}
-.pl::before{content:'';position:absolute;left:18px;top:14px;bottom:14px;width:1px;background:linear-gradient(180deg,var(--oro),transparent)}
-.pl .st{display:flex;gap:26px;padding:20px 0}
-.pl .st .dot{flex-shrink:0;width:38px;height:38px;border-radius:50%;border:1px solid var(--oro);background:var(--noche);color:var(--oro2);font-family:var(--fm);font-size:.66rem;display:grid;place-items:center;z-index:1}
-.pl .st b{display:block;font-family:var(--fd);color:var(--wh);font-size:1.4rem;font-weight:500;margin-bottom:6px}
+.pl::before{content:'';position:absolute;left:18px;top:14px;bottom:14px;width:1px;background:linear-gradient(180deg,var(--oro2),transparent)}
+.pl .st{display:flex;gap:26px;padding:19px 0}
+.pl .st .dot{flex-shrink:0;width:38px;height:38px;border-radius:50%;border:1px solid var(--oro2);background:var(--paper);color:var(--oro);font-family:var(--fm);font-size:.65rem;display:grid;place-items:center;z-index:1}
+.pl .st b{display:block;font-family:var(--fd);color:var(--tinta);font-size:1.4rem;font-weight:500;margin-bottom:5px}
 .pl .st p{max-width:56ch;font-size:.94rem}
 
-/* clínica */
-.cl{position:relative;padding:clamp(70px,12vw,140px) clamp(20px,5vw,56px);isolation:isolate;overflow:hidden;text-align:center}
-.cl::before{content:'';position:absolute;inset:0;background:url('img/gal/clinica.jpg') center/cover;z-index:-2}
-.cl::after{content:'';position:absolute;inset:0;background:rgba(11,9,6,.82);z-index:-1}
-.cl blockquote{max-width:900px;margin:22px auto 0;font-family:var(--fd);font-size:clamp(1.5rem,3.6vw,2.7rem);line-height:1.22;color:var(--wh);font-weight:300}
-.cl blockquote em{font-style:italic;color:var(--oro2)}
-.cl .dir{margin-top:28px;font-family:var(--fm);font-size:.64rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--tx2)}
+/* clínica: cita sobre papel, sin foto oscura */
+.cl{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(60px,10vw,120px) clamp(20px,5vw,56px);text-align:center}
+.cl blockquote{max-width:880px;margin:20px auto 0;font-family:var(--fd);font-size:clamp(1.5rem,3.5vw,2.6rem);line-height:1.24;color:var(--tinta);font-weight:300}
+.cl blockquote em{font-style:italic;color:var(--oro)}
+.cl .dir{margin-top:26px;font-family:var(--fm);font-size:.63rem;letter-spacing:2.3px;text-transform:uppercase;color:var(--mut)}
 
 /* galería */
-.gal{padding:clamp(60px,10vw,120px) 0}
-.gal .h{max-width:1160px;margin:0 auto 30px;padding:0 clamp(20px,5vw,56px)}
-.gal .h h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-top:16px}
+.gal{padding:clamp(56px,9vw,110px) 0}
+.gal .h{max-width:1160px;margin:0 auto 28px;padding:0 clamp(20px,5vw,56px)}
+.gal .h h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-top:14px}
 .rail{display:flex;gap:16px;overflow-x:auto;padding:0 clamp(20px,5vw,56px) 18px;scroll-snap-type:x mandatory}
 .rail::-webkit-scrollbar{height:5px}
-.rail::-webkit-scrollbar-thumb{background:rgba(201,162,39,.4);border-radius:8px}
-.rail figure{scroll-snap-align:start;flex:0 0 clamp(240px,32vw,360px);position:relative;overflow:hidden;border-radius:2px}
-.rail img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s;filter:saturate(.92)}
+.rail::-webkit-scrollbar-thumb{background:var(--paper4);border-radius:8px}
+.rail figure{scroll-snap-align:start;flex:0 0 clamp(230px,30vw,330px);position:relative;overflow:hidden;border-radius:18px;box-shadow:0 14px 36px rgba(25,21,16,.12)}
+.rail img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s}
 .rail figure:hover img{transform:scale(1.05)}
-.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 14px;font-family:var(--fm);font-size:.6rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--wh);background:linear-gradient(transparent,rgba(11,9,6,.92))}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 15px 13px;font-family:var(--fm);font-size:.6rem;letter-spacing:1.8px;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(25,21,16,.9))}
 
 /* cierre */
-.fin{position:relative;padding:clamp(80px,13vw,160px) clamp(20px,5vw,56px);text-align:center;isolation:isolate;overflow:hidden;border-top:1px solid rgba(201,162,39,.2)}
-.fin::before{content:'';position:absolute;inset:0;background:url('img/gal/resultado-nuca.jpg') center/cover;opacity:.22;z-index:-2}
-.fin::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(201,162,39,.16),transparent 62%);z-index:-1}
-.fin h2{font-size:clamp(2rem,5.6vw,4.2rem);max-width:18ch;margin:20px auto 16px}
-.fin h2 em{font-style:italic;color:var(--oro2)}
-.fin p{max-width:480px;margin:0 auto 32px;color:var(--tx2)}
-.fin .row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
-footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56px) 26px}
-.ft{max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:26px 56px}
+.fin{position:relative;padding:clamp(70px,12vw,140px) clamp(20px,5vw,56px);text-align:center;background:linear-gradient(170deg,var(--paper2),var(--paper3));border-top:1px solid var(--line);overflow:hidden}
+.fin::before{content:'';position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.14),transparent 62%)}
+.fin>*{position:relative;z-index:1}
+.fin h2{font-size:clamp(2rem,5.4vw,4rem);max-width:18ch;margin:18px auto 14px}
+.fin h2 em{font-style:italic;color:var(--oro)}
+.fin p{max-width:470px;margin:0 auto 30px}
+.fin .row{display:flex;flex-wrap:wrap;justify-content:center;gap:13px}
+footer{background:var(--tinta);color:#9C9384;padding:40px clamp(20px,5vw,56px) 26px}
+.ft{max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:26px 54px}
 .ft .lgf{flex:1;min-width:220px}
-.ft .lgf img{height:64px;margin-bottom:12px}
+.ft .lgf img{height:60px;margin-bottom:12px}
 .ft .lgf p{font-size:.86rem;max-width:280px}
-.ft .c{min-width:180px}
-.ft .c b{display:block;font-family:var(--fm);font-size:.64rem;letter-spacing:2px;text-transform:uppercase;color:var(--oro2);font-weight:400;margin-bottom:12px}
-.ft .c a,.ft .c p{display:block;font-size:.88rem;padding:3px 0}
-.ft .c a:hover{color:var(--oro2)}
-.legal{max-width:1160px;margin:30px auto 0;padding-top:18px;border-top:1px solid rgba(251,248,241,.08);font-family:var(--fm);font-size:.58rem;letter-spacing:1.6px;text-transform:uppercase;color:#6E6555;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.ft .c{min-width:178px}
+.ft .c b{display:block;font-family:var(--fm);font-size:.63rem;letter-spacing:1.9px;text-transform:uppercase;color:var(--oro3);font-weight:400;margin-bottom:11px}
+.ft .c a,.ft .c p{display:block;font-size:.87rem;padding:3px 0}
+.ft .c a:hover{color:#fff}
+.legal{max-width:1160px;margin:28px auto 0;padding-top:17px;border-top:1px solid rgba(253,251,247,.1);font-family:var(--fm);font-size:.57rem;letter-spacing:1.5px;text-transform:uppercase;color:#736A5C;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 
-.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
 .rv.in{opacity:1;transform:none}
-@media(max-width:700px){.cap{min-height:72svh}}
 </style>
 </head>
 <body>
 
-<nav id="nav">
-  <a class="lg" href="#top"><img src="img/logo-simbolo.png" alt="Tricosolutions"></a>
+<nav>
+  <a class="lg" href="#top"><img src="img/logo.png" alt="Tricosolutions · Medicina Capilar y Estética"></a>
   <div class="mid"><a href="#mani">Nosotros</a><a href="#caps">Tratamientos</a><a href="#proc">El proceso</a><a href="#cl">La clínica</a></div>
   <a class="cta" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar</a>
 </nav>
 
 <header class="hero" id="top">
-  <div class="hero-in">
+  <div class="tx">
     <span class="kick">Medicina capilar y estética · Concepción</span>
     <h1>Volver a mirarse <em>sin buscar el ángulo.</em></h1>
     <p class="sub">Micropigmentación capilar, PRP y tratamientos estéticos con una regla que no negociamos: primero evaluamos, después tratamos.</p>
@@ -160,11 +159,18 @@ footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56
       <a class="bt bt-p" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar evaluación</a>
       <a class="bt bt-o" href="#caps">Ver tratamientos</a>
     </div>
+    <div class="meta">
+      <span>O'Higgins 236 · of. 1306 · <b>Concepción</b></span>
+      <span><b>+56 9 5844 5450</b></span>
+    </div>
   </div>
-  <div class="place">
-    O'HIGGINS 236 · OF. 1306<br>
-    <b>CONCEPCIÓN</b><br>
-    +56 9 5844 5450
+  <div class="vis rv">
+    <div class="arco">
+      <video autoplay muted loop playsinline preload="metadata" poster="video/clinica.jpg" aria-label="Tratamientos en la clínica">
+        <source src="video/clinica.mp4" type="video/mp4">
+      </video>
+    </div>
+    <span class="sello"><img src="img/logo.png" alt="Tricosolutions"></span>
   </div>
 </header>
 
@@ -192,14 +198,12 @@ footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56
 
 <section class="caps" id="caps">
   <article class="cap rv">
-    <div class="bg" style="background-image:url('img/gal/micro-macro.jpg')"></div>
-    <div class="cap-in">
+    <div class="ph"><img src="img/gal/micro-macro.jpg" alt="Detalle de micropigmentación capilar" loading="lazy"></div>
+    <div class="tx">
       <span class="num">01</span>
-      <div class="tx">
-        <span class="kick">Densidad</span>
-        <h2>Micropigmentación capilar</h2>
-        <p>Se replica el aspecto del folículo con micropuntos de pigmento. Devuelve la impresión de densidad y redibuja la línea frontal — el resultado se ve el mismo día.</p>
-      </div>
+      <span class="kick">Densidad</span>
+      <h2>Micropigmentación capilar</h2>
+      <p>Se replica el aspecto del folículo con micropuntos de pigmento. Devuelve la impresión de densidad y redibuja la línea frontal — el resultado se ve el mismo día.</p>
       <ul>
         <li>Trabajo por sesiones para graduar el tono</li>
         <li>Línea frontal diseñada para su rostro</li>
@@ -210,14 +214,12 @@ footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56
   </article>
 
   <article class="cap rv">
-    <div class="bg" style="background-image:url('img/gal/prp.jpg')"></div>
-    <div class="cap-in">
+    <div class="ph"><img src="img/gal/prp.jpg" alt="Plasma rico en plaquetas preparado en la clínica" loading="lazy"></div>
+    <div class="tx">
       <span class="num">02</span>
-      <div class="tx">
-        <span class="kick">Estímulo</span>
-        <h2>Tratamientos capilares y PRP</h2>
-        <p>Cuando el folículo todavía está vivo, se puede estimular. Trabajamos con protocolos y PRP a partir de su propio plasma, con controles que muestran la evolución real.</p>
-      </div>
+      <span class="kick">Estímulo</span>
+      <h2>Tratamientos capilares y PRP</h2>
+      <p>Cuando el folículo todavía está vivo, se puede estimular. Trabajamos con protocolos y PRP a partir de su propio plasma, con controles que muestran la evolución real.</p>
       <ul>
         <li>Protocolo intermedio y planes de regeneración</li>
         <li>PRP obtenido de su propia sangre</li>
@@ -228,14 +230,12 @@ footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56
   </article>
 
   <article class="cap rv">
-    <div class="bg" style="background-image:url('img/gal/mujer-pelo.jpg')"></div>
-    <div class="cap-in">
+    <div class="ph"><img src="img/gal/mujer-pelo.jpg" alt="Mujer con cabello saludable" loading="lazy"></div>
+    <div class="tx">
       <span class="num">03</span>
-      <div class="tx">
-        <span class="kick">También ellas</span>
-        <h2>Densidad en mujeres</h2>
-        <p>La pérdida de densidad femenina se habla menos y se vive peor. Se aborda distinto que en hombres, y por eso la evaluación es todavía más importante.</p>
-      </div>
+      <span class="kick">También ellas</span>
+      <h2>Densidad en mujeres</h2>
+      <p>La pérdida de densidad femenina se habla menos y se vive peor. Se aborda distinto que en hombres, y por eso la evaluación es todavía más importante.</p>
       <ul>
         <li>Evaluación específica del patrón femenino</li>
         <li>Micropigmentación de baja densidad</li>
@@ -246,14 +246,12 @@ footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56
   </article>
 
   <article class="cap rv">
-    <div class="bg" style="background-image:url('img/real/faciales.jpg')"></div>
-    <div class="cap-in">
+    <div class="ph"><img src="img/real/faciales.jpg" alt="Tratamiento estético facial" loading="lazy"></div>
+    <div class="tx">
       <span class="num">04</span>
-      <div class="tx">
-        <span class="kick">Rostro y cuerpo</span>
-        <h2>Estética facial y corporal</h2>
-        <p>Rejuvenecimiento facial y procedimientos corporales, con la misma lógica: evaluación primero, plan claro después, cuidados explicados al final.</p>
-      </div>
+      <span class="kick">Rostro y cuerpo</span>
+      <h2>Estética facial y corporal</h2>
+      <p>Rejuvenecimiento facial y procedimientos corporales, con la misma lógica: evaluación primero, plan claro después, cuidados explicados al final.</p>
       <ul>
         <li>Evaluación facial antes de proponer</li>
         <li>Procedimientos con indicaciones por escrito</li>
@@ -328,8 +326,6 @@ footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56
 </footer>
 
 <script>
-var nav=document.getElementById('nav');
-addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>40)},{passive:true});
 var tk=document.getElementById('tk');tk.innerHTML+=tk.innerHTML;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});

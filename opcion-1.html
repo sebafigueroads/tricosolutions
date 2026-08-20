@@ -72,23 +72,29 @@ nav .cta:hover{background:var(--oro);color:var(--tinta)}
 .mani blockquote em{font-style:italic;color:var(--oro)}
 .mani p{max-width:56ch;margin-bottom:16px}
 
-/* capítulos: foto + panel claro (nada de texto sobre foto oscura) */
-.caps{padding:0 0 clamp(20px,4vw,50px)}
-.cap{max-width:1160px;margin:0 auto clamp(34px,5vw,70px);padding:0 clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:clamp(20px,3.4vw,48px);align-items:stretch}
-.cap:nth-of-type(even) .ph{order:2}
-.cap .ph{flex:1.05;min-width:min(300px,100%);overflow:hidden;box-shadow:0 24px 56px rgba(25,21,16,.16);background:var(--paper3)}
-.cap:nth-of-type(odd) .ph{border-radius:20px 20px 20px 130px}
-.cap:nth-of-type(even) .ph{border-radius:20px 20px 130px 20px}
-.cap .ph img{width:100%;height:100%;min-height:clamp(280px,42vh,430px);object-fit:cover;transition:transform 1.1s ease}
-.cap .ph:hover img{transform:scale(1.04)}
-.cap .tx{flex:1;min-width:min(310px,100%);display:flex;flex-direction:column;justify-content:center;padding:clamp(6px,2vw,22px) 0}
-.cap .num{font-family:var(--fd);font-size:clamp(2.2rem,4.6vw,3.4rem);color:var(--paper4);line-height:.9;margin-bottom:6px}
-.cap h2{font-size:clamp(1.7rem,3.8vw,2.7rem);margin:8px 0 12px}
-.cap .tx>p{max-width:48ch;margin-bottom:16px}
-.cap ul{list-style:none;border-top:1px solid var(--line)}
-.cap ul li{padding:11px 2px;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--tinta);display:flex;gap:12px;font-weight:400;transition:.25s}
+/* capítulos INMERSIVOS en clave clara: la foto va a sangre y ocupa la pantalla
+   —el recurso que el cliente aprobó— pero el velo es de PAPEL, no negro, y el
+   texto va en tinta. Así se mantiene el impacto sin salir del blanco del rubro. */
+.caps{padding:0 0 clamp(20px,4vw,44px)}
+.cap{position:relative;min-height:92svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;margin-bottom:clamp(26px,4vw,56px)}
+.cap:nth-of-type(odd){border-radius:0 clamp(60px,12vw,190px) 0 0}
+.cap:nth-of-type(even){border-radius:clamp(60px,12vw,190px) 0 0 0}
+.cap .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transform:scale(1.05);transition:transform 1.4s ease}
+.cap:hover .bg{transform:scale(1)}
+/* velo claro en dos tiempos: deja respirar la foto arriba y garantiza que el
+   texto de abajo se lea en tinta con 8:1 de contraste */
+.cap::after{content:'';position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(253,251,247,.12) 0%,rgba(253,251,247,.55) 36%,rgba(253,251,247,.93) 66%,rgba(253,251,247,.99) 100%)}
+.cap-in{width:100%;max-width:1160px;margin:0 auto;padding:clamp(28px,5vw,60px) clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;align-items:flex-end;gap:22px clamp(28px,5vw,60px)}
+.cap .num{display:block;font-family:var(--fd);font-size:clamp(2.4rem,5.4vw,3.8rem);color:transparent;-webkit-text-stroke:1px var(--oro2);line-height:.85;margin-bottom:10px}
+.cap .tx{flex:1;min-width:min(300px,100%)}
+.cap h2{font-size:clamp(1.9rem,4.6vw,3.4rem);margin:10px 0 13px}
+.cap .tx>p{max-width:48ch;color:var(--tinta2)}
+.cap ul{list-style:none;min-width:min(280px,100%);flex:.9;border-top:1px solid rgba(25,21,16,.22)}
+.cap ul li{padding:12px 2px;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--tinta);display:flex;gap:12px;font-weight:400;transition:.25s}
 .cap ul li::before{content:'✦';color:var(--oro)}
 .cap ul li:hover{padding-left:10px}
+@media(max-width:700px){.cap{min-height:82svh}}
 
 /* proceso */
 .proc{max-width:1160px;margin:0 auto;padding:clamp(56px,9vw,110px) clamp(20px,5vw,56px)}
@@ -198,12 +204,14 @@ footer{background:var(--tinta);color:#9C9384;padding:40px clamp(20px,5vw,56px) 2
 
 <section class="caps" id="caps">
   <article class="cap rv">
-    <div class="ph"><img src="img/gal/micro-macro.jpg" alt="Detalle de micropigmentación capilar" loading="lazy"></div>
-    <div class="tx">
-      <span class="num">01</span>
-      <span class="kick">Densidad</span>
-      <h2>Micropigmentación capilar</h2>
-      <p>Se replica el aspecto del folículo con micropuntos de pigmento. Devuelve la impresión de densidad y redibuja la línea frontal — el resultado se ve el mismo día.</p>
+    <div class="bg" style="background-image:url('img/gal/micro-macro.jpg')"></div>
+    <div class="cap-in">
+      <div class="tx">
+        <span class="num">01</span>
+        <span class="kick">Densidad</span>
+        <h2>Micropigmentación capilar</h2>
+        <p>Se replica el aspecto del folículo con micropuntos de pigmento. Devuelve la impresión de densidad y redibuja la línea frontal — el resultado se ve el mismo día.</p>
+      </div>
       <ul>
         <li>Trabajo por sesiones para graduar el tono</li>
         <li>Línea frontal diseñada para su rostro</li>
@@ -214,12 +222,14 @@ footer{background:var(--tinta);color:#9C9384;padding:40px clamp(20px,5vw,56px) 2
   </article>
 
   <article class="cap rv">
-    <div class="ph"><img src="img/gal/prp.jpg" alt="Plasma rico en plaquetas preparado en la clínica" loading="lazy"></div>
-    <div class="tx">
-      <span class="num">02</span>
-      <span class="kick">Estímulo</span>
-      <h2>Tratamientos capilares y PRP</h2>
-      <p>Cuando el folículo todavía está vivo, se puede estimular. Trabajamos con protocolos y PRP a partir de su propio plasma, con controles que muestran la evolución real.</p>
+    <div class="bg" style="background-image:url('img/gal/prp.jpg')"></div>
+    <div class="cap-in">
+      <div class="tx">
+        <span class="num">02</span>
+        <span class="kick">Estímulo</span>
+        <h2>Tratamientos capilares y PRP</h2>
+        <p>Cuando el folículo todavía está vivo, se puede estimular. Trabajamos con protocolos y PRP a partir de su propio plasma, con controles que muestran la evolución real.</p>
+      </div>
       <ul>
         <li>Protocolo intermedio y planes de regeneración</li>
         <li>PRP obtenido de su propia sangre</li>
@@ -230,12 +240,14 @@ footer{background:var(--tinta);color:#9C9384;padding:40px clamp(20px,5vw,56px) 2
   </article>
 
   <article class="cap rv">
-    <div class="ph"><img src="img/gal/mujer-pelo.jpg" alt="Mujer con cabello saludable" loading="lazy"></div>
-    <div class="tx">
-      <span class="num">03</span>
-      <span class="kick">También ellas</span>
-      <h2>Densidad en mujeres</h2>
-      <p>La pérdida de densidad femenina se habla menos y se vive peor. Se aborda distinto que en hombres, y por eso la evaluación es todavía más importante.</p>
+    <div class="bg" style="background-image:url('img/gal/mujer-pelo.jpg')"></div>
+    <div class="cap-in">
+      <div class="tx">
+        <span class="num">03</span>
+        <span class="kick">También ellas</span>
+        <h2>Densidad en mujeres</h2>
+        <p>La pérdida de densidad femenina se habla menos y se vive peor. Se aborda distinto que en hombres, y por eso la evaluación es todavía más importante.</p>
+      </div>
       <ul>
         <li>Evaluación específica del patrón femenino</li>
         <li>Micropigmentación de baja densidad</li>
@@ -246,12 +258,14 @@ footer{background:var(--tinta);color:#9C9384;padding:40px clamp(20px,5vw,56px) 2
   </article>
 
   <article class="cap rv">
-    <div class="ph"><img src="img/real/faciales.jpg" alt="Tratamiento estético facial" loading="lazy"></div>
-    <div class="tx">
-      <span class="num">04</span>
-      <span class="kick">Rostro y cuerpo</span>
-      <h2>Estética facial y corporal</h2>
-      <p>Rejuvenecimiento facial y procedimientos corporales, con la misma lógica: evaluación primero, plan claro después, cuidados explicados al final.</p>
+    <div class="bg" style="background-image:url('img/real/faciales.jpg')"></div>
+    <div class="cap-in">
+      <div class="tx">
+        <span class="num">04</span>
+        <span class="kick">Rostro y cuerpo</span>
+        <h2>Estética facial y corporal</h2>
+        <p>Rejuvenecimiento facial y procedimientos corporales, con la misma lógica: evaluación primero, plan claro después, cuidados explicados al final.</p>
+      </div>
       <ul>
         <li>Evaluación facial antes de proponer</li>
         <li>Procedimientos con indicaciones por escrito</li>

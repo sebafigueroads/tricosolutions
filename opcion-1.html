@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espejo — Tricosolutions · Opción 1</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --noche:#0B0906;--noche2:#131009;--noche3:#1D1810;
+  --oro:#C9A227;--oro2:#E8C766;--oro3:#F4E4B0;
+  --tx:#A99E8B;--tx2:#D6CDBB;--wh:#FBF8F1;
+  --f:'Inter',sans-serif;--fd:'Cormorant Garamond',serif;--fm:'JetBrains Mono',monospace;
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--f);background:var(--noche);color:var(--tx);line-height:1.72;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--fd);color:var(--wh);line-height:1.04;font-weight:500;letter-spacing:-.005em}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+::selection{background:rgba(201,162,39,.3);color:var(--wh)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+.mono{font-family:var(--fm)}
+.kick{font-family:var(--fm);font-size:.62rem;letter-spacing:3.4px;text-transform:uppercase;color:var(--oro);display:inline-block}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(20px,5vw,56px);transition:.35s}
+nav.sc{background:rgba(11,9,6,.93);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,162,39,.16)}
+nav .lg img{height:46px;width:auto}
+nav .mid{display:flex;gap:26px;font-size:.82rem;color:var(--tx2)}
+nav .mid a:hover{color:var(--oro2)}
+nav .cta{font-family:var(--fm);font-size:.68rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--noche);background:var(--oro);padding:12px 22px;border-radius:2px;transition:.3s}
+nav .cta:hover{background:var(--oro3)}
+@media(max-width:960px){nav .mid{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;padding:120px clamp(20px,5vw,56px) clamp(46px,7vh,76px);overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url('img/gal/hombre-hero.jpg') center 22%/cover;z-index:-2;animation:hz 22s ease-out forwards}
+@keyframes hz{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,9,6,.72) 0%,rgba(11,9,6,.34) 34%,rgba(11,9,6,.96) 88%)}
+.hero-in{max-width:1160px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(2.5rem,7.2vw,6rem);max-width:17ch;margin:22px 0 0}
+.hero h1 em{font-style:italic;color:var(--oro2)}
+.hero .sub{max-width:480px;margin-top:24px;font-size:1.04rem;color:var(--tx2)}
+.hero .row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.bt{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:.7rem;letter-spacing:2px;text-transform:uppercase;padding:16px 30px;border-radius:2px;transition:.3s}
+.bt-p{background:var(--oro);color:var(--noche)}
+.bt-p:hover{background:var(--oro3);letter-spacing:2.6px}
+.bt-o{border:1px solid rgba(232,199,102,.42);color:var(--oro2)}
+.bt-o:hover{border-color:var(--oro2);background:rgba(201,162,39,.1)}
+.hero .place{position:absolute;right:clamp(20px,5vw,56px);bottom:clamp(46px,7vh,76px);text-align:right;font-family:var(--fm);font-size:.6rem;letter-spacing:2px;color:var(--tx);line-height:2.1}
+.hero .place b{color:var(--oro2);font-weight:400}
+@media(max-width:900px){.hero .place{display:none}}
+
+/* cinta */
+.cinta{border-top:1px solid rgba(201,162,39,.18);border-bottom:1px solid rgba(201,162,39,.18);overflow:hidden;padding:16px 0;background:var(--noche2)}
+.cinta .track{display:flex;gap:56px;width:max-content;animation:mq 30s linear infinite;font-family:var(--fm);font-size:.64rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--tx2);white-space:nowrap}
+.cinta .track b{color:var(--oro2);font-weight:400}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* manifiesto */
+.mani{padding:clamp(70px,12vw,140px) 0}
+.mani-in{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:clamp(30px,5vw,70px)}
+.mani .l{flex:.8;min-width:min(250px,100%)}
+.mani .r{flex:1.2;min-width:min(400px,100%)}
+.mani blockquote{font-family:var(--fd);font-size:clamp(1.5rem,3.4vw,2.6rem);line-height:1.24;color:var(--wh);font-weight:300;margin-bottom:26px}
+.mani blockquote em{font-style:italic;color:var(--oro2)}
+.mani p{max-width:56ch;margin-bottom:16px}
+
+/* capítulos de tratamiento */
+.caps{padding:0 0 clamp(30px,5vw,60px)}
+.cap{position:relative;min-height:88svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;margin-bottom:clamp(40px,6vw,80px)}
+.cap:nth-of-type(odd){border-radius:0 clamp(60px,12vw,200px) 0 0}
+.cap:nth-of-type(even){border-radius:clamp(60px,12vw,200px) 0 0 0}
+.cap .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transform:scale(1.05);transition:transform 1.3s ease;filter:saturate(.9)}
+.cap:hover .bg{transform:scale(1)}
+.cap::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,9,6,.3),rgba(11,9,6,.95) 82%)}
+.cap-in{width:100%;max-width:1160px;margin:0 auto;padding:clamp(30px,5vw,64px) clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;align-items:flex-end;gap:26px clamp(30px,5vw,64px)}
+.cap .num{font-family:var(--fd);font-size:clamp(3rem,8vw,6rem);color:transparent;-webkit-text-stroke:1px rgba(232,199,102,.55);line-height:.85}
+.cap .tx{flex:1;min-width:min(300px,100%)}
+.cap h2{font-size:clamp(1.9rem,4.6vw,3.4rem);margin:12px 0 14px}
+.cap p{max-width:50ch;color:var(--tx2)}
+.cap ul{list-style:none;min-width:min(280px,100%);flex:.9;border-top:1px solid rgba(232,199,102,.34)}
+.cap ul li{padding:12px 2px;border-bottom:1px solid rgba(251,248,241,.12);font-size:.9rem;color:var(--wh);display:flex;gap:12px;font-weight:400;transition:.25s}
+.cap ul li::before{content:'✦';color:var(--oro2)}
+.cap ul li:hover{padding-left:10px}
+
+/* proceso */
+.proc{max-width:1160px;margin:0 auto;padding:clamp(60px,10vw,120px) clamp(20px,5vw,56px)}
+.proc h2{font-size:clamp(1.9rem,4.4vw,3.2rem);max-width:20ch;margin:18px 0 16px}
+.proc>p{max-width:56ch;margin-bottom:44px}
+.pl{position:relative;display:flex;flex-direction:column}
+.pl::before{content:'';position:absolute;left:18px;top:14px;bottom:14px;width:1px;background:linear-gradient(180deg,var(--oro),transparent)}
+.pl .st{display:flex;gap:26px;padding:20px 0}
+.pl .st .dot{flex-shrink:0;width:38px;height:38px;border-radius:50%;border:1px solid var(--oro);background:var(--noche);color:var(--oro2);font-family:var(--fm);font-size:.66rem;display:grid;place-items:center;z-index:1}
+.pl .st b{display:block;font-family:var(--fd);color:var(--wh);font-size:1.4rem;font-weight:500;margin-bottom:6px}
+.pl .st p{max-width:56ch;font-size:.94rem}
+
+/* clínica */
+.cl{position:relative;padding:clamp(70px,12vw,140px) clamp(20px,5vw,56px);isolation:isolate;overflow:hidden;text-align:center}
+.cl::before{content:'';position:absolute;inset:0;background:url('img/gal/clinica.jpg') center/cover;z-index:-2}
+.cl::after{content:'';position:absolute;inset:0;background:rgba(11,9,6,.82);z-index:-1}
+.cl blockquote{max-width:900px;margin:22px auto 0;font-family:var(--fd);font-size:clamp(1.5rem,3.6vw,2.7rem);line-height:1.22;color:var(--wh);font-weight:300}
+.cl blockquote em{font-style:italic;color:var(--oro2)}
+.cl .dir{margin-top:28px;font-family:var(--fm);font-size:.64rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--tx2)}
+
+/* galería */
+.gal{padding:clamp(60px,10vw,120px) 0}
+.gal .h{max-width:1160px;margin:0 auto 30px;padding:0 clamp(20px,5vw,56px)}
+.gal .h h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-top:16px}
+.rail{display:flex;gap:16px;overflow-x:auto;padding:0 clamp(20px,5vw,56px) 18px;scroll-snap-type:x mandatory}
+.rail::-webkit-scrollbar{height:5px}
+.rail::-webkit-scrollbar-thumb{background:rgba(201,162,39,.4);border-radius:8px}
+.rail figure{scroll-snap-align:start;flex:0 0 clamp(240px,32vw,360px);position:relative;overflow:hidden;border-radius:2px}
+.rail img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s;filter:saturate(.92)}
+.rail figure:hover img{transform:scale(1.05)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 14px;font-family:var(--fm);font-size:.6rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--wh);background:linear-gradient(transparent,rgba(11,9,6,.92))}
+
+/* cierre */
+.fin{position:relative;padding:clamp(80px,13vw,160px) clamp(20px,5vw,56px);text-align:center;isolation:isolate;overflow:hidden;border-top:1px solid rgba(201,162,39,.2)}
+.fin::before{content:'';position:absolute;inset:0;background:url('img/gal/resultado-nuca.jpg') center/cover;opacity:.22;z-index:-2}
+.fin::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(201,162,39,.16),transparent 62%);z-index:-1}
+.fin h2{font-size:clamp(2rem,5.6vw,4.2rem);max-width:18ch;margin:20px auto 16px}
+.fin h2 em{font-style:italic;color:var(--oro2)}
+.fin p{max-width:480px;margin:0 auto 32px;color:var(--tx2)}
+.fin .row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+footer{border-top:1px solid rgba(251,248,241,.09);padding:40px clamp(20px,5vw,56px) 26px}
+.ft{max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:26px 56px}
+.ft .lgf{flex:1;min-width:220px}
+.ft .lgf img{height:64px;margin-bottom:12px}
+.ft .lgf p{font-size:.86rem;max-width:280px}
+.ft .c{min-width:180px}
+.ft .c b{display:block;font-family:var(--fm);font-size:.64rem;letter-spacing:2px;text-transform:uppercase;color:var(--oro2);font-weight:400;margin-bottom:12px}
+.ft .c a,.ft .c p{display:block;font-size:.88rem;padding:3px 0}
+.ft .c a:hover{color:var(--oro2)}
+.legal{max-width:1160px;margin:30px auto 0;padding-top:18px;border-top:1px solid rgba(251,248,241,.08);font-family:var(--fm);font-size:.58rem;letter-spacing:1.6px;text-transform:uppercase;color:#6E6555;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:700px){.cap{min-height:72svh}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="lg" href="#top"><img src="img/logo-simbolo.png" alt="Tricosolutions"></a>
+  <div class="mid"><a href="#mani">Nosotros</a><a href="#caps">Tratamientos</a><a href="#proc">El proceso</a><a href="#cl">La clínica</a></div>
+  <a class="cta" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-in">
+    <span class="kick">Medicina capilar y estética · Concepción</span>
+    <h1>Volver a mirarse <em>sin buscar el ángulo.</em></h1>
+    <p class="sub">Micropigmentación capilar, PRP y tratamientos estéticos con una regla que no negociamos: primero evaluamos, después tratamos.</p>
+    <div class="row">
+      <a class="bt bt-p" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar evaluación</a>
+      <a class="bt bt-o" href="#caps">Ver tratamientos</a>
+    </div>
+  </div>
+  <div class="place">
+    O'HIGGINS 236 · OF. 1306<br>
+    <b>CONCEPCIÓN</b><br>
+    +56 9 5844 5450
+  </div>
+</header>
+
+<div class="cinta" aria-hidden="true">
+  <div class="track" id="tk">
+    <span>MICROPIGMENTACIÓN <b>CAPILAR</b></span>
+    <span>TRATAMIENTOS <b>CAPILARES</b></span>
+    <span><b>PRP</b> CON PLASMA PROPIO</span>
+    <span>ESTÉTICA <b>FACIAL</b></span>
+    <span>TRATAMIENTOS <b>CORPORALES</b></span>
+    <span>EVALUACIÓN <b>PREVIA SIEMPRE</b></span>
+  </div>
+</div>
+
+<section class="mani" id="mani">
+  <div class="mani-in">
+    <div class="l rv"><span class="kick">Nuestra forma</span></div>
+    <div class="r rv">
+      <blockquote>Nadie llega acá por vanidad. Llegan cansados de <em>elegir el ángulo</em> de cada foto.</blockquote>
+      <p>Por eso lo primero nunca es un tratamiento: es mirar. Revisamos el cuero cabelludo, entendemos qué está pasando y lo explicamos en palabras normales, sin tecnicismos que confundan ni promesas que no se puedan cumplir.</p>
+      <p>Después viene el plan: qué se puede hacer, en cuántas sesiones, qué va a sentir y qué resultado esperar. Y si en su caso no somos la solución, también se lo decimos. Es lo que más nos agradecen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="caps" id="caps">
+  <article class="cap rv">
+    <div class="bg" style="background-image:url('img/gal/micro-macro.jpg')"></div>
+    <div class="cap-in">
+      <span class="num">01</span>
+      <div class="tx">
+        <span class="kick">Densidad</span>
+        <h2>Micropigmentación capilar</h2>
+        <p>Se replica el aspecto del folículo con micropuntos de pigmento. Devuelve la impresión de densidad y redibuja la línea frontal — el resultado se ve el mismo día.</p>
+      </div>
+      <ul>
+        <li>Trabajo por sesiones para graduar el tono</li>
+        <li>Línea frontal diseñada para su rostro</li>
+        <li>También en cicatrices y zonas puntuales</li>
+        <li>Retoques de mantención según su piel</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="cap rv">
+    <div class="bg" style="background-image:url('img/gal/prp.jpg')"></div>
+    <div class="cap-in">
+      <span class="num">02</span>
+      <div class="tx">
+        <span class="kick">Estímulo</span>
+        <h2>Tratamientos capilares y PRP</h2>
+        <p>Cuando el folículo todavía está vivo, se puede estimular. Trabajamos con protocolos y PRP a partir de su propio plasma, con controles que muestran la evolución real.</p>
+      </div>
+      <ul>
+        <li>Protocolo intermedio y planes de regeneración</li>
+        <li>PRP obtenido de su propia sangre</li>
+        <li>Controles de seguimiento agendados</li>
+        <li>Indicación honesta: si no va a servir, se dice</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="cap rv">
+    <div class="bg" style="background-image:url('img/gal/mujer-pelo.jpg')"></div>
+    <div class="cap-in">
+      <span class="num">03</span>
+      <div class="tx">
+        <span class="kick">También ellas</span>
+        <h2>Densidad en mujeres</h2>
+        <p>La pérdida de densidad femenina se habla menos y se vive peor. Se aborda distinto que en hombres, y por eso la evaluación es todavía más importante.</p>
+      </div>
+      <ul>
+        <li>Evaluación específica del patrón femenino</li>
+        <li>Micropigmentación de baja densidad</li>
+        <li>Protocolos capilares y seguimiento</li>
+        <li>Atención de enfermería especializada</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="cap rv">
+    <div class="bg" style="background-image:url('img/real/faciales.jpg')"></div>
+    <div class="cap-in">
+      <span class="num">04</span>
+      <div class="tx">
+        <span class="kick">Rostro y cuerpo</span>
+        <h2>Estética facial y corporal</h2>
+        <p>Rejuvenecimiento facial y procedimientos corporales, con la misma lógica: evaluación primero, plan claro después, cuidados explicados al final.</p>
+      </div>
+      <ul>
+        <li>Evaluación facial antes de proponer</li>
+        <li>Procedimientos con indicaciones por escrito</li>
+        <li>Cuidados posteriores acompañados</li>
+        <li>Controles para ajustar el plan</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="proc rv" id="proc">
+  <span class="kick">El proceso</span>
+  <h2>Cuatro momentos, sin saltos.</h2>
+  <p>Lo que hace la diferencia no es el equipo que se usa, es el orden en que se hacen las cosas.</p>
+  <div class="pl">
+    <div class="st"><span class="dot">01</span><div><b>Conversamos</b><p>Nos escribe por WhatsApp contando qué le preocupa y coordinamos una hora que le acomode.</p></div></div>
+    <div class="st"><span class="dot">02</span><div><b>Evaluamos</b><p>Revisamos el cuero cabelludo o la piel y le explicamos qué está pasando, sin tecnicismos.</p></div></div>
+    <div class="st"><span class="dot">03</span><div><b>Tratamos</b><p>El plan que corresponde a su caso: sesiones, tiempos, qué va a sentir y qué resultado esperar.</p></div></div>
+    <div class="st"><span class="dot">04</span><div><b>Acompañamos</b><p>Controles y cuidados posteriores. El resultado se cuida después, no solo el día de la sesión.</p></div></div>
+  </div>
+</section>
+
+<section class="cl rv" id="cl">
+  <span class="kick">La clínica</span>
+  <blockquote>«Por fin alguien me explicó <em>qué tenía</em> antes de venderme algo.»</blockquote>
+  <div class="dir">Av. Libertador Bernardo O'Higgins 236, oficina 1306 · Concepción</div>
+</section>
+
+<section class="gal">
+  <div class="h rv"><span class="kick">En la clínica</span><h2>Cómo trabajamos.</h2></div>
+  <div class="rail rv">
+    <figure><img src="img/gal/consulta.jpg" alt="Evaluación capilar con tricoscopio" loading="lazy"><figcaption>Evaluación con tricoscopía</figcaption></figure>
+    <figure><img src="img/real/micropigmentacion.jpg" alt="Sesión de micropigmentación capilar" loading="lazy"><figcaption>Micropigmentación</figcaption></figure>
+    <figure><img src="img/real/capilares.jpg" alt="Tratamiento capilar" loading="lazy"><figcaption>Tratamiento capilar</figcaption></figure>
+    <figure><img src="img/gal/herramientas.jpg" alt="Instrumental estéril de la clínica" loading="lazy"><figcaption>Instrumental estéril</figcaption></figure>
+    <figure><img src="img/real/faciales.jpg" alt="Tratamiento facial" loading="lazy"><figcaption>Estética facial</figcaption></figure>
+    <figure><img src="img/gal/clinica.jpg" alt="Box de atención" loading="lazy"><figcaption>Box de atención</figcaption></figure>
+  </div>
+</section>
+
+<section class="fin">
+  <span class="kick">Primer paso</span>
+  <h2>Empiece por <em>saber qué tiene.</em></h2>
+  <p>La evaluación define todo lo demás. Escríbanos y coordinamos su hora en Concepción.</p>
+  <div class="row">
+    <a class="bt bt-p" href="https://wa.me/56958445450" target="_blank" rel="noopener">WhatsApp +56 9 5844 5450</a>
+    <a class="bt bt-o" href="https://instagram.com/clinicatricosolutions" target="_blank" rel="noopener">@clinicatricosolutions</a>
+  </div>
+</section>
+
+<footer>
+  <div class="ft">
+    <div class="lgf">
+      <img src="img/logo-simbolo.png" alt="Tricosolutions">
+      <p>Tricosolutions · Medicina capilar y estética. Evaluación, tratamiento y seguimiento.</p>
+    </div>
+    <div class="c">
+      <b>Tratamientos</b>
+      <a href="#caps">Micropigmentación capilar</a><a href="#caps">Tratamientos capilares y PRP</a><a href="#caps">Densidad en mujeres</a><a href="#caps">Estética facial y corporal</a>
+    </div>
+    <div class="c">
+      <b>Contacto</b>
+      <a href="https://wa.me/56958445450" target="_blank" rel="noopener">+56 9 5844 5450</a>
+      <p>Av. Libertador Bernardo<br>O'Higgins 236, of. 1306<br>Concepción</p>
+      <a href="https://instagram.com/clinicatricosolutions" target="_blank" rel="noopener">@clinicatricosolutions</a>
+    </div>
+  </div>
+  <div class="legal">
+    <span>Tricosolutions · Medicina Capilar y Estética</span>
+    <span>Propuesta de rediseño · Opción 1 «Espejo»</span>
+  </div>
+</footer>
+
+<script>
+var nav=document.getElementById('nav');
+addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>40)},{passive:true});
+var tk=document.getElementById('tk');tk.innerHTML+=tk.innerHTML;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

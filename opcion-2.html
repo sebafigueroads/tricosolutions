@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Folículo — Tricosolutions · Opción 2</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --hueso:#FAF7F0;--hueso2:#F1EBDD;--hueso3:#E4DBC7;
+  --tinta:#1A1712;--tinta2:#3E3830;--mut:#7E7566;
+  --oro:#B8912A;--oro2:#D9B449;--verde:#2F6B4F;
+  --line:rgba(26,23,18,.14);
+  --f:'Instrument Sans',sans-serif;--fd:'Instrument Serif',serif;--fm:'JetBrains Mono',monospace;
+}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:var(--f);background:var(--hueso);color:var(--tinta2);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--fd);color:var(--tinta);line-height:1.02;font-weight:400;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+::selection{background:rgba(184,145,42,.24)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,52px)}
+.kick{font-family:var(--fm);font-size:.62rem;letter-spacing:2.8px;text-transform:uppercase;color:var(--oro);display:inline-block}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(20px,5vw,52px);background:rgba(250,247,240,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .lg img{height:44px;width:auto}
+nav .mid{display:flex;gap:24px;font-size:.85rem;font-weight:500;color:var(--mut)}
+nav .mid a:hover{color:var(--oro)}
+nav .cta{font-weight:600;font-size:.84rem;color:var(--hueso);background:var(--tinta);padding:11px 22px;border-radius:100px;transition:.3s}
+nav .cta:hover{background:var(--oro);color:var(--tinta)}
+@media(max-width:940px){nav .mid{display:none}}
+
+/* hero editorial */
+.hero{max-width:1120px;margin:0 auto;padding:clamp(102px,14vh,150px) clamp(20px,5vw,52px) clamp(40px,6vw,70px)}
+.hero h1{font-size:clamp(2.6rem,7.6vw,6.2rem);max-width:16ch;margin:20px 0 0}
+.hero h1 em{font-style:italic;color:var(--oro)}
+.hero .two{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px);margin-top:clamp(24px,4vw,42px);align-items:flex-start}
+.hero .two p{flex:1;min-width:min(320px,100%);font-size:1.04rem;max-width:52ch}
+.hero .two .side{flex:.7;min-width:min(240px,100%);border-left:2px solid var(--oro);padding-left:20px}
+.hero .two .side p{font-size:.92rem;margin-bottom:14px}
+.hero .row{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.bt{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.92rem;padding:15px 28px;border-radius:100px;transition:.28s}
+.bt-p{background:var(--tinta);color:var(--hueso)}
+.bt-p:hover{background:var(--oro);color:var(--tinta);transform:translateY(-2px)}
+.bt-o{border:1.6px solid var(--tinta);color:var(--tinta)}
+.bt-o:hover{background:var(--tinta);color:var(--hueso)}
+.hero-ph{margin-top:clamp(30px,5vw,56px);border-radius:280px 280px 22px 22px;overflow:hidden;box-shadow:0 30px 70px rgba(26,23,18,.2)}
+.hero-ph img{width:100%;height:clamp(260px,48vh,520px);object-fit:cover;object-position:center 26%}
+
+/* datos */
+.datos{background:var(--tinta);color:var(--hueso3);padding:clamp(34px,5vw,54px) 0;margin-top:clamp(40px,6vw,70px)}
+.datos-in{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,52px);display:flex;flex-wrap:wrap;gap:22px clamp(26px,4vw,50px)}
+.datos .d{flex:1;min-width:min(200px,100%)}
+.datos .d b{display:block;font-family:var(--fd);font-size:clamp(1.6rem,3.4vw,2.4rem);color:var(--hueso);line-height:1;margin-bottom:6px}
+.datos .d span{font-family:var(--fm);font-size:.62rem;letter-spacing:1.8px;text-transform:uppercase;color:#9B9182}
+
+/* lección: cómo funciona el pelo */
+.lec{padding:clamp(60px,10vw,120px) 0}
+.lec-h{max-width:640px;margin-bottom:clamp(28px,4vw,46px)}
+.lec-h h2{font-size:clamp(1.9rem,4.6vw,3.2rem);margin:14px 0 12px}
+.lec-h p{color:var(--mut)}
+.pasos-l{display:flex;flex-wrap:wrap;gap:clamp(20px,3vw,36px);align-items:stretch}
+.pl-ph{flex:1;min-width:min(300px,100%);border-radius:22px 22px 22px 120px;overflow:hidden;box-shadow:0 20px 50px rgba(26,23,18,.16)}
+.pl-ph img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.pl-tx{flex:1.15;min-width:min(320px,100%);display:flex;flex-direction:column;justify-content:center}
+.et{display:flex;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+.et:first-child{border-top:1px solid var(--line)}
+.et .n{font-family:var(--fm);font-size:.66rem;color:var(--oro);padding-top:5px;min-width:34px}
+.et b{display:block;font-family:var(--fd);font-size:1.28rem;color:var(--tinta);margin-bottom:4px}
+.et p{font-size:.92rem}
+
+/* tratamientos como fichas de herbario */
+.trat{padding:0 0 clamp(60px,10vw,110px)}
+.tr{display:flex;flex-wrap:wrap;gap:clamp(20px,3.4vw,44px);align-items:center;padding:clamp(22px,3.4vw,38px) 0;border-top:1px solid var(--line)}
+.tr:nth-child(even) .ph{order:2}
+.tr .ph{flex:1;min-width:min(290px,100%);border-radius:20px;overflow:hidden;background:var(--hueso2)}
+.tr .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s}
+.tr .ph:hover img{transform:scale(1.05)}
+.tr .tx{flex:1.1;min-width:min(300px,100%)}
+.tr .tag{font-family:var(--fm);font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--hueso);background:var(--verde);border-radius:100px;padding:6px 13px;display:inline-block;margin-bottom:12px}
+.tr h3{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:10px}
+.tr p{font-size:.96rem;margin-bottom:14px;max-width:52ch}
+.tr dl{display:flex;flex-direction:column;margin-bottom:16px}
+.tr dl>div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.tr dt{font-family:var(--fm);font-size:.62rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--mut);padding-top:3px}
+.tr dd{font-size:.9rem;font-weight:600;color:var(--tinta);text-align:right}
+.tr .go{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;color:var(--oro);border-bottom:2px solid rgba(184,145,42,.32);padding-bottom:2px;transition:.25s}
+.tr .go:hover{gap:14px;border-color:var(--oro)}
+
+/* honestidad */
+.hon{background:var(--hueso2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(56px,9vw,100px) 0}
+.hon-in{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,52px);display:flex;flex-wrap:wrap;gap:clamp(26px,4vw,60px)}
+.hon .l{flex:.85;min-width:min(260px,100%)}
+.hon .l h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:14px 0}
+.hon .r{flex:1.15;min-width:min(320px,100%)}
+.hon .r .item{padding:16px 0;border-bottom:1px solid var(--line)}
+.hon .r .item:first-child{border-top:1px solid var(--line)}
+.hon .r .item b{display:block;font-size:1rem;color:var(--tinta);margin-bottom:4px}
+.hon .r .item p{font-size:.92rem}
+
+/* clínica */
+.cli{padding:clamp(60px,10vw,110px) 0}
+.cli-in{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,52px);display:flex;flex-wrap:wrap;gap:clamp(26px,4vw,54px);align-items:center}
+.cli .ph{flex:1.1;min-width:min(300px,100%);border-radius:22px 120px 22px 22px;overflow:hidden;box-shadow:0 24px 56px rgba(26,23,18,.18)}
+.cli .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cli .tx{flex:1;min-width:min(300px,100%)}
+.cli h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:14px 0 12px}
+.cli p{margin-bottom:14px}
+.cli .dl2{border-top:1px solid var(--line);margin-bottom:20px}
+.cli .dl2 div{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.cli .dl2 span{font-family:var(--fm);font-size:.62rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--oro);min-width:88px;padding-top:3px}
+.cli .dl2 b{color:var(--tinta);font-weight:600}
+
+/* cierre */
+.fin{background:var(--tinta);color:var(--hueso3);padding:clamp(64px,11vw,120px) clamp(20px,5vw,52px);text-align:center;position:relative;overflow:hidden}
+.fin::before{content:'';position:absolute;inset:0;background:url('img/gal/micro-macro.jpg') center/cover;opacity:.16}
+.fin>*{position:relative;z-index:1}
+.fin h2{color:var(--hueso);font-size:clamp(2rem,5vw,3.4rem);max-width:20ch;margin:18px auto 14px}
+.fin h2 em{font-style:italic;color:var(--oro2)}
+.fin p{max-width:480px;margin:0 auto 28px}
+.fin .row{display:flex;flex-wrap:wrap;justify-content:center;gap:13px}
+.fin .bt-w{background:var(--oro2);color:var(--tinta)}
+.fin .bt-w:hover{background:var(--hueso);transform:translateY(-2px)}
+.fin .bt-g{border:1.6px solid rgba(250,247,240,.4);color:var(--hueso)}
+.fin .bt-g:hover{border-color:var(--oro2);color:var(--oro2)}
+footer{background:var(--tinta);border-top:1px solid rgba(250,247,240,.1);color:#948A7B;padding:36px clamp(20px,5vw,52px) 24px}
+.ft{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 50px}
+.ft .lgf{flex:1;min-width:210px}
+.ft .lgf img{height:60px;margin-bottom:11px}
+.ft .lgf p{font-size:.86rem;max-width:280px}
+.ft .c{min-width:175px}
+.ft .c b{display:block;font-family:var(--fm);font-size:.62rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--oro2);font-weight:400;margin-bottom:11px}
+.ft .c a,.ft .c p{display:block;font-size:.87rem;padding:3px 0}
+.ft .c a:hover{color:var(--hueso)}
+.legal{max-width:1120px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(250,247,240,.09);font-family:var(--fm);font-size:.58rem;letter-spacing:1.5px;text-transform:uppercase;color:#6C6355;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 22px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="lg" href="#top"><img src="img/logo.png" alt="Tricosolutions"></a>
+  <div class="mid"><a href="#lec">Cómo funciona</a><a href="#trat">Tratamientos</a><a href="#hon">Lo que no hacemos</a><a href="#cli">La clínica</a></div>
+  <a class="cta" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar evaluación</a>
+</nav>
+
+<header class="hero" id="top">
+  <span class="kick">Medicina capilar y estética · Concepción</span>
+  <h1>El pelo no se cae de un día para otro. <em>Se avisa.</em></h1>
+  <div class="two">
+    <p>Y ese aviso se puede leer: hay folículos que están vivos y se pueden estimular, y zonas donde ya no queda nada que estimular. Saber cuál es cuál es la diferencia entre un tratamiento que funciona y meses perdidos.</p>
+    <div class="side">
+      <p><b style="color:var(--tinta)">Por eso partimos siempre por la evaluación.</b> Miramos el cuero cabelludo, le explicamos qué encontramos y recién ahí hablamos de tratamientos.</p>
+      <p class="kick" style="color:var(--mut)">Enfermería especializada · O'Higgins 236, of. 1306</p>
+    </div>
+  </div>
+  <div class="row">
+    <a class="bt bt-p" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar mi evaluación</a>
+    <a class="bt bt-o" href="#lec">Entender qué me pasa</a>
+  </div>
+  <div class="hero-ph rv"><img src="img/gal/consulta.jpg" alt="Evaluación capilar con tricoscopio en la clínica"></div>
+</header>
+
+<div class="datos">
+  <div class="datos-in">
+    <div class="d"><b>1º</b><span>La evaluación, siempre primero</span></div>
+    <div class="d"><b>2</b><span>Caminos: estimular o simular densidad</span></div>
+    <div class="d"><b>PRP</b><span>Con su propio plasma</span></div>
+    <div class="d"><b>Concepción</b><span>O'Higgins 236, oficina 1306</span></div>
+  </div>
+</div>
+
+<section class="lec" id="lec">
+  <div class="wrap">
+    <div class="lec-h rv">
+      <span class="kick">Cómo funciona</span>
+      <h2>Qué miramos cuando miramos su cuero cabelludo.</h2>
+      <p>La evaluación no es un trámite para venderle algo: es lo que define si hay algo que estimular o si hay que simular densidad.</p>
+    </div>
+    <div class="pasos-l">
+      <div class="pl-ph rv"><img src="img/gal/micro-macro.jpg" alt="Detalle macro del cuero cabelludo" loading="lazy"></div>
+      <div class="pl-tx rv">
+        <div class="et"><span class="n">01</span><div><b>Si el folículo está vivo</b><p>Se ve más fino, más corto, pero está. Ahí tiene sentido estimularlo: protocolos capilares y PRP.</p></div></div>
+        <div class="et"><span class="n">02</span><div><b>Si el folículo ya no está</b><p>Ningún tratamiento lo va a revivir. Lo honesto es decirlo, y ahí la micropigmentación devuelve la impresión de densidad.</p></div></div>
+        <div class="et"><span class="n">03</span><div><b>Si hay de los dos</b><p>Es el caso más común: se combinan. Se estimula donde hay folículo y se simula donde no lo hay.</p></div></div>
+        <div class="et"><span class="n">04</span><div><b>Y se controla</b><p>Volvemos a mirar en los controles: es la única forma de saber si el plan está funcionando de verdad.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trat" id="trat">
+  <div class="wrap">
+    <div class="lec-h rv">
+      <span class="kick">Tratamientos</span>
+      <h2>Cada uno sirve para algo distinto.</h2>
+    </div>
+
+    <article class="tr rv">
+      <div class="ph"><img src="img/real/micropigmentacion.jpg" alt="Micropigmentación capilar en sesión" loading="lazy"></div>
+      <div class="tx">
+        <span class="tag">Simula densidad</span>
+        <h3>Micropigmentación capilar</h3>
+        <p>Micropuntos de pigmento que replican el aspecto del folículo. No hace crecer pelo: hace que el cuero cabelludo deje de verse.</p>
+        <dl>
+          <div><dt>Para qué sirve</dt><dd>Densidad visual y línea frontal</dd></div>
+          <div><dt>Cuándo se ve</dt><dd>Desde la primera sesión</dd></div>
+          <div><dt>Cómo se hace</dt><dd>En sesiones, graduando el tono</dd></div>
+        </dl>
+        <a class="go" href="https://wa.me/56958445450" target="_blank" rel="noopener">Consultar por micropigmentación →</a>
+      </div>
+    </article>
+
+    <article class="tr rv">
+      <div class="ph"><img src="img/gal/prp.jpg" alt="Plasma rico en plaquetas preparado en la clínica" loading="lazy"></div>
+      <div class="tx">
+        <span class="tag">Estimula el folículo</span>
+        <h3>PRP y protocolos capilares</h3>
+        <p>Se obtiene plasma de su propia sangre y se aplica en la zona a tratar, junto a protocolos de regeneración y controles.</p>
+        <dl>
+          <div><dt>Para qué sirve</dt><dd>Folículo débil pero vivo</dd></div>
+          <div><dt>Cuándo se ve</dt><dd>Requiere sesiones y paciencia</dd></div>
+          <div><dt>Requisito</dt><dd>Evaluación previa, sin excepción</dd></div>
+        </dl>
+        <a class="go" href="https://wa.me/56958445450" target="_blank" rel="noopener">Consultar por PRP →</a>
+      </div>
+    </article>
+
+    <article class="tr rv">
+      <div class="ph"><img src="img/gal/mujer-pelo.jpg" alt="Mujer con cabello saludable" loading="lazy"></div>
+      <div class="tx">
+        <span class="tag">Patrón femenino</span>
+        <h3>Densidad en mujeres</h3>
+        <p>La pérdida femenina no se ve igual ni se trata igual: suele ser difusa, no en zonas definidas, y eso cambia todo el enfoque.</p>
+        <dl>
+          <div><dt>Para qué sirve</dt><dd>Pérdida difusa de densidad</dd></div>
+          <div><dt>Enfoque</dt><dd>Evaluación específica del patrón</dd></div>
+          <div><dt>Opciones</dt><dd>Protocolos o micropigmentación suave</dd></div>
+        </dl>
+        <a class="go" href="https://wa.me/56958445450" target="_blank" rel="noopener">Consultar mi caso →</a>
+      </div>
+    </article>
+
+    <article class="tr rv">
+      <div class="ph"><img src="img/real/faciales.jpg" alt="Tratamiento estético facial" loading="lazy"></div>
+      <div class="tx">
+        <span class="tag">Rostro y cuerpo</span>
+        <h3>Estética facial y corporal</h3>
+        <p>Rejuvenecimiento facial y procedimientos corporales, con la misma lógica de evaluación previa, plan claro y cuidados posteriores.</p>
+        <dl>
+          <div><dt>Para qué sirve</dt><dd>Cuidado y rejuvenecimiento</dd></div>
+          <div><dt>Cómo empieza</dt><dd>Consulta de evaluación</dd></div>
+          <div><dt>Incluye</dt><dd>Indicaciones y controles</dd></div>
+        </dl>
+        <a class="go" href="https://wa.me/56958445450" target="_blank" rel="noopener">Consultar por estética →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="hon" id="hon">
+  <div class="hon-in">
+    <div class="l rv">
+      <span class="kick">Lo que no hacemos</span>
+      <h2>Prometer lo que el pelo no puede dar.</h2>
+      <p style="color:var(--mut)">Esta lista es tan importante como la de tratamientos.</p>
+    </div>
+    <div class="r rv">
+      <div class="item"><b>No vendemos antes de evaluar</b><p>Si alguien le ofrece un tratamiento capilar sin mirarle el cuero cabelludo, está vendiendo, no tratando.</p></div>
+      <div class="item"><b>No prometemos hacer crecer pelo donde no hay folículo</b><p>Cuando el folículo ya no está, no vuelve. Lo que sí se puede es devolver la apariencia de densidad.</p></div>
+      <div class="item"><b>No hacemos todo en una sola sesión</b><p>La micropigmentación se gradúa en sesiones justamente para que no se note artificial.</p></div>
+      <div class="item"><b>No publicamos precios que después cambian</b><p>El valor depende de la superficie y las sesiones de su caso. Se lo damos claro después de la evaluación.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cli" id="cli">
+  <div class="cli-in">
+    <div class="ph rv"><img src="img/gal/clinica.jpg" alt="Box de atención de la clínica" loading="lazy"></div>
+    <div class="tx rv">
+      <span class="kick">La clínica</span>
+      <h2>Un lugar donde se puede preguntar cualquier cosa.</h2>
+      <p>Atendemos en el centro de Concepción con atención de enfermería especializada. Lo que más nos dicen quienes vienen es que salieron entendiendo qué tenían — y eso es exactamente el objetivo de la primera hora.</p>
+      <div class="dl2">
+        <div><span>Dónde</span><b>Av. Libertador Bernardo O'Higgins 236, of. 1306, Concepción</b></div>
+        <div><span>Horas</span><b>Se coordinan por WhatsApp: +56 9 5844 5450</b></div>
+        <div><span>Redes</span><b>@clinicatricosolutions</b></div>
+      </div>
+      <a class="bt bt-p" href="https://wa.me/56958445450" target="_blank" rel="noopener">Agendar mi evaluación</a>
+    </div>
+  </div>
+</section>
+
+<section class="fin">
+  <span class="kick" style="color:var(--oro2)">Primer paso</span>
+  <h2>Que alguien mire bien, <em>por fin.</em></h2>
+  <p>La evaluación define todo lo demás. Escríbanos contando qué le preocupa y coordinamos su hora.</p>
+  <div class="row">
+    <a class="bt bt-w" href="https://wa.me/56958445450" target="_blank" rel="noopener">WhatsApp +56 9 5844 5450</a>
+    <a class="bt bt-g" href="https://instagram.com/clinicatricosolutions" target="_blank" rel="noopener">@clinicatricosolutions</a>
+  </div>
+</section>
+
+<footer>
+  <div class="ft">
+    <div class="lgf">
+      <img src="img/logo-simbolo.png" alt="Tricosolutions">
+      <p>Tricosolutions · Medicina capilar y estética en Concepción.</p>
+    </div>
+    <div class="c">
+      <b>Tratamientos</b>
+      <a href="#trat">Micropigmentación capilar</a><a href="#trat">PRP y protocolos</a><a href="#trat">Densidad en mujeres</a><a href="#trat">Estética facial y corporal</a>
+    </div>
+    <div class="c">
+      <b>Antes de venir</b>
+      <a href="#lec">Cómo funciona</a><a href="#hon">Lo que no hacemos</a><a href="#cli">La clínica</a>
+    </div>
+    <div class="c">
+      <b>Contacto</b>
+      <a href="https://wa.me/56958445450" target="_blank" rel="noopener">+56 9 5844 5450</a>
+      <p>O'Higgins 236, of. 1306<br>Concepción</p>
+      <a href="https://instagram.com/clinicatricosolutions" target="_blank" rel="noopener">@clinicatricosolutions</a>
+    </div>
+  </div>
+  <div class="legal">
+    <span>Tricosolutions · Medicina Capilar y Estética</span>
+    <span>Propuesta de rediseño · Opción 2 «Folículo»</span>
+  </div>
+</footer>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
